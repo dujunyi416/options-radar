@@ -1,10 +1,25 @@
-# Options Radar Archive · 192 篇 (84 已推送)
+# Options Radar Archive · 198 篇 (85 已推送)
 
 > 所有命中关键词的论文 (不论是否最终被推送). 按论文发表周倒序.
-> 最近更新: 2026-11-09 11:45 AEST
+> 最近更新: 2026-11-16 12:08 AEST
 > `✓` = 已推送到飞书 (即出现在某次 brief 里). 按 Ctrl/Cmd + F 搜索.
 > JSON 原始档案: [archive.jsonl](archive.jsonl)
 
+
+## 2026-W46 · 6 篇
+
+- **2026-11-12** ✓ · `arXiv q-fin.MF` · [Price-impact Martingale optimal transport](https://arxiv.org/abs/2611.17247v1) `options`
+  - _Erhan Bayraktar, Shuoqing Deng, Daxin Huang, Dominykas Norgilas_
+- **2026-11-12** ✓ · `arXiv q-fin.MF` · [Media Trading with Censored Auction Prices: A Stochastic Control and Reinforcement Learning Approach](https://arxiv.org/abs/2611.16992v1) `methodology`
+  - _Yun-Ithry Gamrani, Huyên Pham_
+- **2026-11-12** ✓ · `arXiv q-fin.MF` · [Novel Esscher concepts for informational risks and valuation in market models under random horizon](https://arxiv.org/abs/2611.16129v1) `⭐long-dated` `methodology`
+  - _Tahir Choulli, Ella Elazkany_
+- **2026-11-11** ✓ · `arXiv q-fin.MF` · [Convergence rates for truncated and discretised signature expansions](https://arxiv.org/abs/2611.16087v1) `options`
+  - _Eduardo Abi Jaber, Dorinel Bastide, Ronan Pécheul, Clément Rey_
+- **2026-11-11** ✓ · `arXiv q-fin.MF` · [Gatheral's Conjecture: General sufficient conditions for refutation](https://arxiv.org/abs/2611.15391v1) `options` `methodology`
+  - _Elisa Alòs, Òscar Burés, Vladimir Lucic_
+- **2026-11-10** ✓ · `Mathematical Finance` · [An Ambit Field Framework for the Full Panel of Day‐Ahead Electricity Prices](https://doi.org/10.1111/mafi.70068) `options`
+  - _Thomas K. Kloster_
 
 ## 2026-W45 · 5 篇
 
@@ -210,15 +225,15 @@
 
 ## 2026-W33 · 5 篇
 
-- **2026-08-14** ✓ · `Review of Derivatives Research` · [Correction: How do option contract sizes affect investor composition and market quality?](https://doi.org/10.1007/s11147-026-09244-9) `options`
+- **2026-08-14** · `Review of Derivatives Research` · [Correction: How do option contract sizes affect investor composition and market quality?](https://doi.org/10.1007/s11147-026-09244-9) `options`
   - _Jaeram Lee, Doojin Ryu, Robert Webb_
-- **2026-08-13** ✓ · `arXiv q-fin.MF` · [Fee Implied Volatility on Uniswap v3: A DEX Native Proxy and Its Limits](https://arxiv.org/abs/2608.13340v1) `options`
+- **2026-08-13** · `arXiv q-fin.MF` · [Fee Implied Volatility on Uniswap v3: A DEX Native Proxy and Its Limits](https://arxiv.org/abs/2608.13340v1) `options`
   - _Amy Oumayma Khaldoun_
-- **2026-08-12** ✓ · `arXiv q-fin.MF` · [DYSANOS Generative Dynamic Smooth Arbitrage-free Non-parametric Option Surfaces](https://arxiv.org/abs/2608.12587v1) `options`
+- **2026-08-12** · `arXiv q-fin.MF` · [DYSANOS Generative Dynamic Smooth Arbitrage-free Non-parametric Option Surfaces](https://arxiv.org/abs/2608.12587v1) `options`
   - _Hans Buehler, Blanka Horvath, Anastasis Kratsios_
-- **2026-08-12** ✓ · `arXiv q-fin.CP` · [Beyond the Skew-Stickiness Ratio: Transport Geometry of Spot-Driven Variance Surface Dynamics](https://arxiv.org/abs/2608.12493v1) `options` `methodology`
+- **2026-08-12** · `arXiv q-fin.CP` · [Beyond the Skew-Stickiness Ratio: Transport Geometry of Spot-Driven Variance Surface Dynamics](https://arxiv.org/abs/2608.12493v1) `options` `methodology`
   - _Charlie Che, Pradeepta Das_
-- **2026-08-11** ✓ · `arXiv q-fin.PR` · [Optimal Pricing and Hedging of SOFR Derivatives](https://arxiv.org/abs/2608.10711v1) `options`
+- **2026-08-11** · `arXiv q-fin.PR` · [Optimal Pricing and Hedging of SOFR Derivatives](https://arxiv.org/abs/2608.10711v1) `options`
   - _Teemu Pennanen, Waleed Taoum_
 
 ## 2026-W32 · 5 篇
