@@ -1,10 +1,39 @@
-# Options Radar Archive · 198 篇 (85 已推送)
+# Options Radar Archive · 211 篇 (87 已推送)
 
 > 所有命中关键词的论文 (不论是否最终被推送). 按论文发表周倒序.
-> 最近更新: 2026-11-16 12:08 AEST
+> 最近更新: 2026-11-23 12:45 AEST
 > `✓` = 已推送到飞书 (即出现在某次 brief 里). 按 Ctrl/Cmd + F 搜索.
 > JSON 原始档案: [archive.jsonl](archive.jsonl)
 
+
+## 2026-W47 · 13 篇
+
+- **2026-11-19** ✓ · `arXiv q-fin.CP` · [Error analysis for the numerical approximation of the quantile hedging problem](https://arxiv.org/abs/2611.26673v1) `methodology`
+  - _Cyril Bénézet, Cyril Nefzaoui-Blanchard, Sergio Pulido_
+- **2026-11-19** ✓ · `arXiv q-fin.CP` · [Feasible sub-replicating portfolios for basket options via the block rearrangement algorithm](https://arxiv.org/abs/2611.26119v1) `options`
+  - _Mohamad Hassan Abou Daya, Carole Bernard, Steven Vanduffel_
+- **2026-11-19** ✓ · `arXiv q-fin.RM` · [A Solvency II-Based Framework for Pricing Structural Longevity Risk under an Affine Mortality Model](https://arxiv.org/abs/2611.26670v1) `⭐long-dated`
+  - _Madiha Bouhouche, Said Khalil, Fadoua Badaoui_
+- **2026-11-19** · `arXiv q-fin.CP` · [Quantum Calibration of Local-Volatility Surfaces from Sparse Option Quotes](https://arxiv.org/abs/2611.25344v1) `options` `methodology`
+  - _Kentaro Hoshisashi_
+- **2026-11-19** · `Review of Derivatives Research` · [European option pricing under a skew generalized secant hyperbolic terminal-law model](https://doi.org/10.1007/s11147-026-09252-9) `options`
+  - _Yifan Ye_
+- **2026-11-18** ✓ · `arXiv q-fin.MF` · [A joint framework for SPX, VIX and VXX](https://arxiv.org/abs/2611.25047v1) `options` `methodology`
+  - _Martino Grasselli, Andrea Stanghellini, Sara Svaluto-Ferro_
+- **2026-11-18** ✓ · `arXiv q-fin.MF` · [Algorithmic Market Making Can Lead to Rough Volatility Through the Order Book](https://arxiv.org/abs/2611.24028v1) `methodology`
+  - _Sai Niranjan Ramachandran_
+- **2026-11-17** · `arXiv q-fin.CP` · [Spectral Pricing of Corridor Products under Layered Local Volatility](https://arxiv.org/abs/2611.23587v1) `methodology`
+  - _Andrey Itkin, Dmitry Muravey_
+- **2026-11-17** ✓ · `arXiv q-fin.MF` · [Total Positivity Properties of American Options](https://arxiv.org/abs/2611.23495v1) `options` `methodology`
+  - _Paul Glasserman, Mike Li, Dan Pirjol_
+- **2026-11-17** ✓ · `arXiv q-fin.RM` · [Distributional Deep Hedging](https://arxiv.org/abs/2611.26652v1) `methodology`
+  - _El-Amine Cherrat, Skander Kazdaghli, Iordanis Kerenidis_
+- **2026-11-17** ✓ · `arXiv q-fin.CP` · [Beyond Strike Remapping: Conditional-Gamma Pricing of Leveraged ETF Options under Local Volatility](https://arxiv.org/abs/2611.22604v1) `options` `methodology`
+  - _Guolin Chen, Jiang Zhou, Richard Ma, Xia Sheng, Anson Tse, Terry Wei_
+- **2026-11-16** ✓ · `arXiv q-fin.PR` · [European derivatives pricing via constrained Gaussian process regressions](https://arxiv.org/abs/2611.20746v1) `options` `methodology`
+  - _Arnaud Servais, Donatien Hainaut_
+- **2026-11-16** · `arXiv q-fin.CP` · [Mollification Regularization and Asymptotic Correction for Analytical Expansion of BSDEs with Non-Smooth Terminal Conditions. I. Theory](https://arxiv.org/abs/2611.20550v1) `options`
+  - _Liangliang Zhang_
 
 ## 2026-W46 · 6 篇
 
@@ -118,7 +147,7 @@
   - _Iosif Zimbidis, Ronnie Sircar_
 - **2026-10-01** ✓ · `Quantitative Finance` · [A new input convex neural network with application to options pricing](https://doi.org/10.1080/14697688.2026.2729193) `options`
   - _Vincent Lemaire, Gilles Pagès, Christian Yeo_
-- **2026-10-01** ✓ · `Journal of Banking and Finance` · [Opacity in security design: The role of post-issuance derivative trading](https://doi.org/10.1016/j.jbankfin.2026.107790) `options`
+- **2026-10-01** · `Journal of Banking and Finance` · [Opacity in security design: The role of post-issuance derivative trading](https://doi.org/10.1016/j.jbankfin.2026.107790) `options`
   - _Fabrizio Adriani, Subir Bose, Xing Gao_
 - **2026-09-30** ✓ · `arXiv q-fin.CP` · [Stochastic Knothe-Rosenblatt: Light-speed Calibration of Stochastic Local Volatility Models](https://arxiv.org/abs/2609.39256v1) `options` `methodology`
   - _Mathias Beiglböck, Manuel Hasenbichler, Gudmund Pammer_
@@ -210,17 +239,17 @@
 
 ## 2026-W34 · 6 篇
 
-- **2026-08-20** ✓ · `arXiv q-fin.MF` · [The Reconfiguration Premium: Co-movement Structure as an Unspanned Dimension of the Variance Risk Premium](https://arxiv.org/abs/2608.20020v1) `methodology`
+- **2026-08-20** · `arXiv q-fin.MF` · [The Reconfiguration Premium: Co-movement Structure as an Unspanned Dimension of the Variance Risk Premium](https://arxiv.org/abs/2608.20020v1) `methodology`
   - _Lucas Carvalho_
-- **2026-08-19** ✓ · `arXiv q-fin.CP` · [Deep-MKV-TS: Path-Dependent McKean--Vlasov Control for Financial Time Series Generation](https://arxiv.org/abs/2608.19394v1) `methodology`
+- **2026-08-19** · `arXiv q-fin.CP` · [Deep-MKV-TS: Path-Dependent McKean--Vlasov Control for Financial Time Series Generation](https://arxiv.org/abs/2608.19394v1) `methodology`
   - _Samer El Boustany, Théo Basseras, Samy Mekkaoui, Alexandre Alouadi, Yadh Hafsi, …_
-- **2026-08-18** ✓ · `arXiv q-fin.CP` · [COS-TT-CHF: A Tensor-Train Characteristic-Function COS Method for Multi-Asset Option Pricing](https://arxiv.org/abs/2608.17636v1) `options` `methodology`
+- **2026-08-18** · `arXiv q-fin.CP` · [COS-TT-CHF: A Tensor-Train Characteristic-Function COS Method for Multi-Asset Option Pricing](https://arxiv.org/abs/2608.17636v1) `options` `methodology`
   - _Lucas Arenstein, Michael Kastoryano_
-- **2026-08-18** ✓ · `arXiv q-fin.RM` · [A generic nonparametric value-at-risk estimator for high dimensions](https://arxiv.org/abs/2608.17481v1) `options`
+- **2026-08-18** · `arXiv q-fin.RM` · [A generic nonparametric value-at-risk estimator for high dimensions](https://arxiv.org/abs/2608.17481v1) `options`
   - _Siyuan Sun_
-- **2026-08-17** ✓ · `arXiv q-fin.MF` · [When ratios fall: A dynamic approach to contingent convertibles](https://arxiv.org/abs/2608.16842v1) `methodology`
+- **2026-08-17** · `arXiv q-fin.MF` · [When ratios fall: A dynamic approach to contingent convertibles](https://arxiv.org/abs/2608.16842v1) `methodology`
   - _Li Chen, Liang Wang, Weixuan Xia_
-- **2026-08-17** ✓ · `arXiv q-fin.MF` · [Rough Volatility Across Assets](https://arxiv.org/abs/2608.16749v1) `options` `methodology`
+- **2026-08-17** · `arXiv q-fin.MF` · [Rough Volatility Across Assets](https://arxiv.org/abs/2608.16749v1) `options` `methodology`
   - _Saad Mouti_
 
 ## 2026-W33 · 5 篇
