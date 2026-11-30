@@ -1,10 +1,29 @@
-# Options Radar Archive · 211 篇 (87 已推送)
+# Options Radar Archive · 219 篇 (89 已推送)
 
 > 所有命中关键词的论文 (不论是否最终被推送). 按论文发表周倒序.
-> 最近更新: 2026-11-23 12:45 AEST
+> 最近更新: 2026-11-30 13:26 AEST
 > `✓` = 已推送到飞书 (即出现在某次 brief 里). 按 Ctrl/Cmd + F 搜索.
 > JSON 原始档案: [archive.jsonl](archive.jsonl)
 
+
+## 2026-W48 · 8 篇
+
+- **2026-11-26** ✓ · `arXiv q-fin.CP` · [Fourier-Block CTMC Pricing of American Futures Options under Jump-Diffusion Models](https://arxiv.org/abs/2611.35557v1) `options` `methodology`
+  - _Shunyi Wang, Junyi Zhou, Qiang Niu, Yi Hong_
+- **2026-11-25** ✓ · `arXiv q-fin.MF` · [Large deviations for integrated exponentials of Gaussian Volterra processes - application to variance options](https://arxiv.org/abs/2611.34567v1) `options` `methodology`
+  - _Antoine Jacquier, Mugad Oumgari, Dan Pirjol, Lingjiong Zhu_
+- **2026-11-24** ✓ · `arXiv q-fin.MF` · [Rough log-normal stochastic volatility with quadratic drift: second-moment stability and the martingale property under positive correlation](https://arxiv.org/abs/2611.32791v1) `options` `methodology`
+  - _Artur Sepp, Parviz Rakhmonov_
+- **2026-11-24** ✓ · `arXiv q-fin.RM` · [Delta-Vega Hedging with Deep Reinforcement Learning: From Simulation to Reality](https://arxiv.org/abs/2611.32790v1) `options` `methodology`
+  - _Michele Colombi, Marco Di Francesco, Pietro Rossi_
+- **2026-11-24** ✓ · `Review of Derivatives Research` · [Linear-information-flow price models: bilateral inverse-Gaussian option pricing and directional information rates](https://doi.org/10.1007/s11147-026-09253-8) `options`
+  - _Jan Vecer_
+- **2026-11-23** ✓ · `arXiv q-fin.CP` · [A Kernel Framework for Linear Operator Equations](https://arxiv.org/abs/2611.31626v1) `options` `methodology`
+  - _Damir Filipovic, Valentin Tissot-Daguette_
+- **2026-11-23** · `arXiv q-fin.CP` · [Design an Algorithmic Stablecoin based on a Predictive PID Controller](https://arxiv.org/abs/2611.30982v1) `options`
+  - _Yuqiao Zhao, Wai-Ki Ching, Chi-Wing Wong_
+- **2026-11-23** ✓ · `arXiv q-fin.MF` · [Robust bounds for American fixed-strike lookback puts](https://arxiv.org/abs/2611.30980v1) `options`
+  - _Yongqing Xu_
 
 ## 2026-W47 · 13 篇
 
@@ -226,15 +245,15 @@
 
 ## 2026-W35 · 5 篇
 
-- **2026-08-29** ✓ · `Review of Derivatives Research` · [Collared takeover exchange options with ratio barriers: practical extensions of the Haug–Haug knock-in/out Margrabe formula](https://doi.org/10.1007/s11147-026-09246-7) `options`
+- **2026-08-29** · `Review of Derivatives Research` · [Collared takeover exchange options with ratio barriers: practical extensions of the Haug–Haug knock-in/out Margrabe formula](https://doi.org/10.1007/s11147-026-09246-7) `options`
   - _Espen Gaarder Haug_
-- **2026-08-25** ✓ · `arXiv q-fin.CP` · [Harvesting the Volatility Risk Premium: A Learning-to-Rank Approach](https://arxiv.org/abs/2608.24786v1) `options` `methodology`
+- **2026-08-25** · `arXiv q-fin.CP` · [Harvesting the Volatility Risk Premium: A Learning-to-Rank Approach](https://arxiv.org/abs/2608.24786v1) `options` `methodology`
   - _Maciej Wysocki_
-- **2026-08-25** ✓ · `Journal of Finance` · [Longevity, Health, and Housing Risk Management in Retirement](https://doi.org/10.1111/jofi.70077) `⭐long-dated`
+- **2026-08-25** · `Journal of Finance` · [Longevity, Health, and Housing Risk Management in Retirement](https://doi.org/10.1111/jofi.70077) `⭐long-dated`
   - _PIERRE‐CARL MICHAUD, PASCAL ST‐AMOUR_
-- **2026-08-24** ✓ · `arXiv q-fin.RM` · [The Physical Crash Frontier: What Finite Option Quotes Can and Cannot Reveal](https://arxiv.org/abs/2608.23274v1) `options`
+- **2026-08-24** · `arXiv q-fin.RM` · [The Physical Crash Frontier: What Finite Option Quotes Can and Cannot Reveal](https://arxiv.org/abs/2608.23274v1) `options`
   - _Jirong Zhuang_
-- **2026-08-24** ✓ · `arXiv q-fin.CP` · [Diagonal Frog meets ADI: trading matrix exponentials for rational maps in the Fokker--Planck equation](https://arxiv.org/abs/2608.22703v1) `options`
+- **2026-08-24** · `arXiv q-fin.CP` · [Diagonal Frog meets ADI: trading matrix exponentials for rational maps in the Fokker--Planck equation](https://arxiv.org/abs/2608.22703v1) `options`
   - _Andrey Itkin, Rakhymzhan Kazbek_
 
 ## 2026-W34 · 6 篇
