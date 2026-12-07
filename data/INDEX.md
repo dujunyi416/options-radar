@@ -1,10 +1,40 @@
-# Options Radar Archive · 219 篇 (89 已推送)
+# Options Radar Archive · 231 篇 (87 已推送)
 
 > 所有命中关键词的论文 (不论是否最终被推送). 按论文发表周倒序.
-> 最近更新: 2026-11-30 13:26 AEST
+> 最近更新: 2026-12-07 13:27 AEST
 > `✓` = 已推送到飞书 (即出现在某次 brief 里). 按 Ctrl/Cmd + F 搜索.
 > JSON 原始档案: [archive.jsonl](archive.jsonl)
 
+
+## 2027-W05 · 1 篇
+
+- **2027-02-01** ✓ · `Journal of Banking and Finance` · [Options traders, short-term reversals, and return predictability](https://doi.org/10.1016/j.jbankfin.2026.107870) `options`
+  - _Yufeng Han, Dayong Huang, Xiao Xiao_
+
+## 2026-W49 · 11 篇
+
+- **2026-12-04** ✓ · `arXiv q-fin.CP` · [Nonlinear range accruals under time-dependent local volatility](https://arxiv.org/abs/2612.06837v1) `options` `methodology`
+  - _Andrey Itkin_
+- **2026-12-03** ✓ · `arXiv q-fin.MF` · [On propagation of (strong-)convexity by real martingale diffusions](https://arxiv.org/abs/2612.05905v1) `options`
+  - _Julio Backhoff, Armand Ley, Clara Unterberger_
+- **2026-12-03** · `Quantitative Finance` · [Ambiguity-averse deep hedging with feature clustering](https://doi.org/10.1080/14697688.2026.2752887) `methodology`
+  - _Adam C. Jones, Blanka Horvath, Christoph Reisinger, Ben Wood, Lianjun Bai, Amira…_
+- **2026-12-02** ✓ · `arXiv q-fin.CP` · [VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting](https://arxiv.org/abs/2612.03947v1) `methodology`
+  - _Sayan Dhan, Selvaraju Natarajan_
+- **2026-12-02** ✓ · `arXiv q-fin.CP` · [Geometry-Adapted Spectral Pricing of Two-Asset Knockout Options](https://arxiv.org/abs/2612.03885v1) `options`
+  - _Alvin Yadav, Sören Petrat_
+- **2026-12-01** ✓ · `arXiv q-fin.CP` · [Observable-Augmented Martingale Optimal Transport for Robust Pricing and Hedging of Multi-Asset Exotics](https://arxiv.org/abs/2612.02887v1) `methodology`
+  - _Charlie Che, Pradeepta Das, Tongseok Lim, Yue Sun_
+- **2026-12-01** · `arXiv q-fin.MF` · [Pathwise Nonuniqueness in the Rough Heston Model](https://arxiv.org/abs/2612.02277v1) `methodology`
+  - _Eyal Neuman_
+- **2026-12-01** ✓ · `arXiv q-fin.MF` · [Exact finite superhedging on conditional return supports under trading constraints](https://arxiv.org/abs/2612.01659v1) `options`
+  - _Wenqing Zhang_
+- **2026-12-01** ✓ · `arXiv q-fin.MF` · [A Note on Geometric Spot Response and Smile Transport](https://arxiv.org/abs/2612.01555v1) `options` `methodology`
+  - _Tatsuki Nakajima_
+- **2026-12-01** ✓ · `arXiv q-fin.MF` · [Pathwise Non-Uniqueness of the Rough CIR and the Rough Heston Model](https://arxiv.org/abs/2612.01310v1) `methodology`
+  - _Florian Huber_
+- **2026-11-30** ✓ · `arXiv q-fin.MF` · [An Explicit Distributional Representation for the SABR Model via Explosive Diffusions](https://arxiv.org/abs/2611.40813v1) `options` `methodology`
+  - _Michał Barski, Bartłomiej Polaczyk, Maciej Wiśniewolski_
 
 ## 2026-W48 · 8 篇
 
@@ -216,31 +246,31 @@
 
 ## 2026-W36 · 13 篇
 
-- **2026-09-03** ✓ · `arXiv q-fin.CP` · [Global Multi-Maturity SPX-VIX Calibration Beyond Markovian Stitching](https://arxiv.org/abs/2609.04087v1) `options`
+- **2026-09-03** · `arXiv q-fin.CP` · [Global Multi-Maturity SPX-VIX Calibration Beyond Markovian Stitching](https://arxiv.org/abs/2609.04087v1) `options`
   - _Atithi Acharya, Yue Sun, Brandon Augustino, Shouvanik Chakrabarti, Shree Hari Su…_
-- **2026-09-02** ✓ · `arXiv q-fin.CP` · [Insights on Time-consistent Deep Hedging under Elicitable Dynamic Risk Measures](https://arxiv.org/abs/2609.02014v1) `options` `methodology`
+- **2026-09-02** · `arXiv q-fin.CP` · [Insights on Time-consistent Deep Hedging under Elicitable Dynamic Risk Measures](https://arxiv.org/abs/2609.02014v1) `options` `methodology`
   - _Shuyi Zhang, Frédéric Godin_
-- **2026-09-02** ✓ · `Quantitative Finance` · [Refined expansions of the skew-stickiness ratio in stochastic volatility models](https://doi.org/10.1080/14697688.2026.2714860) `methodology`
+- **2026-09-02** · `Quantitative Finance` · [Refined expansions of the skew-stickiness ratio in stochastic volatility models](https://doi.org/10.1080/14697688.2026.2714860) `methodology`
   - _F. Bourgey, J. Delemotte, S. De Marco_
-- **2026-09-02** ✓ · `Review of Derivatives Research` · [Does managerial ability affect financial derivatives usage? Evidence from China](https://doi.org/10.1007/s11147-026-09245-8) `options`
+- **2026-09-02** · `Review of Derivatives Research` · [Does managerial ability affect financial derivatives usage? Evidence from China](https://doi.org/10.1007/s11147-026-09245-8) `options`
   - _Kun Su, Miaomiao Zhang, Chengyun Liu, Tairan Kevin Huang, Yunhe Dong_
-- **2026-09-01** ✓ · `arXiv q-fin.CP` · [Adaptive singular-point method for pricing and hedging surrenderable equity-linked contracts](https://arxiv.org/abs/2609.01323v1) `⭐long-dated` `methodology`
+- **2026-09-01** · `arXiv q-fin.CP` · [Adaptive singular-point method for pricing and hedging surrenderable equity-linked contracts](https://arxiv.org/abs/2609.01323v1) `⭐long-dated` `methodology`
   - _Andrea Molent, Marcellino Gaudenzi_
-- **2026-09-01** ✓ · `arXiv q-fin.RM` · [Pricing the DeFi Tail: Do Protocols or Depositors Price Operational Risk?](https://arxiv.org/abs/2609.00911v1) `options`
+- **2026-09-01** · `arXiv q-fin.RM` · [Pricing the DeFi Tail: Do Protocols or Depositors Price Operational Risk?](https://arxiv.org/abs/2609.00911v1) `options`
   - _Nils Bundi_
 - **2026-09-01** · `Journal of Financial Economics` · [Carbon VIX: Carbon price uncertainty and decarbonization investments](https://doi.org/10.1016/j.jfineco.2026.104328) `options`
   - _Maximilian Fuchs, Johannes Stroebel, Julian Terstegge_
-- **2026-08-31** ✓ · `arXiv q-fin.CP` · [Single- and Multilevel Quadrature with Error Control for Fourier Pricing under the Rough Heston Model](https://arxiv.org/abs/2609.00438v1) `methodology`
+- **2026-08-31** · `arXiv q-fin.CP` · [Single- and Multilevel Quadrature with Error Control for Fourier Pricing under the Rough Heston Model](https://arxiv.org/abs/2609.00438v1) `methodology`
   - _Chiheb Ben Hammouda, Abderrahmene Ben Romdhane, Michael Samet, Raul F. Tempone_
-- **2026-08-31** ✓ · `arXiv q-fin.CP` · [Latent-Space No-Arbitrage Geometry of Generative Models for Implied Volatility Surfaces](https://arxiv.org/abs/2609.00332v1) `options` `methodology`
+- **2026-08-31** · `arXiv q-fin.CP` · [Latent-Space No-Arbitrage Geometry of Generative Models for Implied Volatility Surfaces](https://arxiv.org/abs/2609.00332v1) `options` `methodology`
   - _Jing Wang, Shuaiqiang Liu, Cornelis Vuik_
-- **2026-08-31** ✓ · `arXiv q-fin.CP` · [Neural Calibration of a Complete Market Model](https://arxiv.org/abs/2608.30867v1) `options` `methodology`
+- **2026-08-31** · `arXiv q-fin.CP` · [Neural Calibration of a Complete Market Model](https://arxiv.org/abs/2608.30867v1) `options` `methodology`
   - _Andrea Molent, Michel Vellekoop_
-- **2026-08-31** ✓ · `arXiv q-fin.MF` · [A note on markets with semi-static trading strategies](https://arxiv.org/abs/2608.30558v1) `options`
+- **2026-08-31** · `arXiv q-fin.MF` · [A note on markets with semi-static trading strategies](https://arxiv.org/abs/2608.30558v1) `options`
   - _Miklós Rásonyi_
-- **2026-08-31** ✓ · `arXiv q-fin.MF` · [Optimal Block Time for AMM Liquidity Providers under Jump-Diffusion Prices](https://arxiv.org/abs/2608.30321v1) `methodology`
+- **2026-08-31** · `arXiv q-fin.MF` · [Optimal Block Time for AMM Liquidity Providers under Jump-Diffusion Prices](https://arxiv.org/abs/2608.30321v1) `methodology`
   - _Nils Bundi_
-- **2026-08-31** ✓ · `Mathematical Finance` · [On Short‐Term Behavior of Implied Volatility for Index Options](https://doi.org/10.1111/mafi.70057) `options`
+- **2026-08-31** · `Mathematical Finance` · [On Short‐Term Behavior of Implied Volatility for Index Options](https://doi.org/10.1111/mafi.70057) `options`
   - _Huy N. Chau, Duy Nguyen, Thai Nguyen_
 
 ## 2026-W35 · 5 篇
