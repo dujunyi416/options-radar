@@ -1,7 +1,7 @@
-# Options Radar Archive · 231 篇 (87 已推送)
+# Options Radar Archive · 235 篇 (90 已推送)
 
 > 所有命中关键词的论文 (不论是否最终被推送). 按论文发表周倒序.
-> 最近更新: 2026-12-07 13:27 AEST
+> 最近更新: 2026-12-14 20:00 AEST
 > `✓` = 已推送到飞书 (即出现在某次 brief 里). 按 Ctrl/Cmd + F 搜索.
 > JSON 原始档案: [archive.jsonl](archive.jsonl)
 
@@ -10,6 +10,17 @@
 
 - **2027-02-01** ✓ · `Journal of Banking and Finance` · [Options traders, short-term reversals, and return predictability](https://doi.org/10.1016/j.jbankfin.2026.107870) `options`
   - _Yufeng Han, Dayong Huang, Xiao Xiao_
+
+## 2026-W50 · 4 篇
+
+- **2026-12-12** ✓ · `Journal of Finance` · [Demand in the Option Market and the Pricing Kernel](https://doi.org/10.1111/jofi.70101) `options` `methodology`
+  - _CAIO ALMEIDA, GUSTAVO FREIRE_
+- **2026-12-11** ✓ · `arXiv q-fin.CP` · [Feynman-Kac forward-backward interference for quantum option pricing](https://arxiv.org/abs/2612.18482v1) `options` `methodology`
+  - _Boualem Djehiche, Björn Löfdahl_
+- **2026-12-10** ✓ · `arXiv q-fin.RM` · [Exact Simulation of the SABR Model: The General Case](https://arxiv.org/abs/2612.15979v1) `methodology`
+  - _Haodong Gao, Siyi Wang_
+- **2026-12-08** ✓ · `Quantitative Finance` · [Quadratic rough Heston: SPX, VIX, and the SSR](https://doi.org/10.1080/14697688.2026.2764712) `options` `methodology`
+  - _Florian Bourgey, Jim Gatheral_
 
 ## 2026-W49 · 11 篇
 
@@ -241,7 +252,7 @@
 
 ## 2026-W37 · 1 篇
 
-- **2026-09-09** ✓ · `Quantitative Finance` · [Forecasting WTI expected shortfall: the role of option-implied higher-order moments and the futures curve slope](https://doi.org/10.1080/14697688.2026.2724005) `options`
+- **2026-09-09** · `Quantitative Finance` · [Forecasting WTI expected shortfall: the role of option-implied higher-order moments and the futures curve slope](https://doi.org/10.1080/14697688.2026.2724005) `options`
   - _Alexandra H. E. Axcrona, Synne R. Borge, Marie-Hélène Gagnon, Gabriel Power, Mor…_
 
 ## 2026-W36 · 13 篇
