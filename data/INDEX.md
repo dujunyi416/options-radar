@@ -1,7 +1,7 @@
-# Options Radar Archive · 235 篇 (90 已推送)
+# Options Radar Archive · 245 篇 (94 已推送)
 
 > 所有命中关键词的论文 (不论是否最终被推送). 按论文发表周倒序.
-> 最近更新: 2026-12-14 20:00 AEST
+> 最近更新: 2026-12-21 11:15 AEST
 > `✓` = 已推送到飞书 (即出现在某次 brief 里). 按 Ctrl/Cmd + F 搜索.
 > JSON 原始档案: [archive.jsonl](archive.jsonl)
 
@@ -10,6 +10,29 @@
 
 - **2027-02-01** ✓ · `Journal of Banking and Finance` · [Options traders, short-term reversals, and return predictability](https://doi.org/10.1016/j.jbankfin.2026.107870) `options`
   - _Yufeng Han, Dayong Huang, Xiao Xiao_
+
+## 2026-W51 · 10 篇
+
+- **2026-12-17** ✓ · `arXiv q-fin.CP` · [AFPA: Alternating FBSDE--PINN Algorithm for Structural Carbon Allowance Pricing](https://arxiv.org/abs/2612.29093v1) `methodology`
+  - _Erwan Chartier, Matthias Ehrhardt_
+- **2026-12-17** ✓ · `arXiv q-fin.CP` · [Calibrating Local Rough Volatility Models: A Lifted Optimal-Transport Formulation Solved by Neural Operators](https://arxiv.org/abs/2612.28139v1) `options` `methodology`
+  - _Liexin Cheng, Xue Cheng, Shuaiqiang Liu_
+- **2026-12-16** ✓ · `arXiv q-fin.MF` · [Robust hedging of variance-budget claims with fixed-date variance options](https://arxiv.org/abs/2612.26659v1) `options`
+  - _Wenqing Zhang_
+- **2026-12-16** ✓ · `arXiv q-fin.MF` · [Sharp upper bounds for Bermudan puts from European option smiles](https://arxiv.org/abs/2612.26498v1) `options` `methodology`
+  - _Sven Karbach_
+- **2026-12-16** ✓ · `Quantitative Finance` · [Arithmetic models for commodity futures, vanilla, and calendar spread options](https://doi.org/10.1080/14697688.2026.2768317) `options`
+  - _Malthe Rauh Johansen, Nina Lange, David Skovmand_
+- **2026-12-15** ✓ · `arXiv q-fin.MF` · [Field theory and intrinsic metric of the implied volatility surface](https://arxiv.org/abs/2612.25552v1) `options` `methodology`
+  - _Victor Le Coz, Pavel Ioselevich, Jean-Philippe Bouchaud_
+- **2026-12-15** ✓ · `arXiv q-fin.RM` · [Bayesian Computation and Monte Carlo Evaluation of Hysteretic Threshold Conditional Autoregressive Range Models](https://arxiv.org/abs/2612.23520v1) `methodology`
+  - _Edward M. H. Lin, Cathy W. S. Chen_
+- **2026-12-14** ✓ · `arXiv q-fin.MF` · [An Analytical Smile-Based Approximation to Volatility Swaps under Local Volatility](https://arxiv.org/abs/2612.21867v1) `options` `methodology`
+  - _Frido Rolloos_
+- **2026-12-14** ✓ · `arXiv q-fin.CP` · [Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days](https://arxiv.org/abs/2612.21344v1) `options` `methodology`
+  - _Hyunoh Yeo, Jaehoon Lee, Seunghan Lee, Jun Seo, Junhyeok Kang, Sungdong Yoo, Min…_
+- **2026-12-14** ✓ · `arXiv q-fin.MF` · [Optimal consumption and trading with CRRA utility and proportional costs on two stocks](https://arxiv.org/abs/2612.21309v1) `options`
+  - _Junkee Jeon, Takwon Kim, Jehan Oh_
 
 ## 2026-W50 · 4 篇
 
@@ -125,7 +148,7 @@
 
 ## 2026-W44 · 8 篇
 
-- **2026-11-01** ✓ · `Journal of Banking and Finance` · [Option-implied tail asymmetry and bank mortgage pricing during monetary tightening](https://doi.org/10.1016/j.jbankfin.2026.107827) `options`
+- **2026-11-01** · `Journal of Banking and Finance` · [Option-implied tail asymmetry and bank mortgage pricing during monetary tightening](https://doi.org/10.1016/j.jbankfin.2026.107827) `options`
   - _Aditya Goel_
 - **2026-10-31** ✓ · `Journal of Derivatives` · [A Structural Volatility Surface Under Stress and Low Liquidity Conditions](https://doi.org/10.3905/jod.2026.019) `options`
   - _Mario Kobayashi_
@@ -239,15 +262,15 @@
 
 ## 2026-W38 · 5 篇
 
-- **2026-09-17** ✓ · `Finance and Stochastics` · [Analysis of Markov chain approximation for regime-switching jump-diffusions with nonsmooth coefficients: deformed contour integration approach](https://doi.org/10.1007/s00780-026-00605-8) `methodology`
+- **2026-09-17** · `Finance and Stochastics` · [Analysis of Markov chain approximation for regime-switching jump-diffusions with nonsmooth coefficients: deformed contour integration approach](https://doi.org/10.1007/s00780-026-00605-8) `methodology`
   - _Gongqiu Zhang_
-- **2026-09-16** ✓ · `arXiv q-fin.MF` · [Optimal entry and exit for variance swaps: closed-form rules for the perpetual contract](https://arxiv.org/abs/2609.19102v1) `methodology`
+- **2026-09-16** · `arXiv q-fin.MF` · [Optimal entry and exit for variance swaps: closed-form rules for the perpetual contract](https://arxiv.org/abs/2609.19102v1) `methodology`
   - _Jun Maeda_
-- **2026-09-16** ✓ · `Review of Derivatives Research` · [Calibrated predictive regions for static hedging of piecewise-affine claims with option portfolios](https://doi.org/10.1007/s11147-026-09248-5) `options`
+- **2026-09-16** · `Review of Derivatives Research` · [Calibrated predictive regions for static hedging of piecewise-affine claims with option portfolios](https://doi.org/10.1007/s11147-026-09248-5) `options`
   - _Nikolaos Halidias_
-- **2026-09-16** ✓ · `Review of Derivatives Research` · [Valuation of cross-inverse cryptocurrency options with multi-scale stochastic volatility and correlation dynamics](https://doi.org/10.1007/s11147-026-09247-6) `options` `methodology`
+- **2026-09-16** · `Review of Derivatives Research` · [Valuation of cross-inverse cryptocurrency options with multi-scale stochastic volatility and correlation dynamics](https://doi.org/10.1007/s11147-026-09247-6) `options` `methodology`
   - _Angelo E. Marasigan_
-- **2026-09-14** ✓ · `arXiv q-fin.MF` · [The skew Brownian motion should not be used as a risk-neutral returns process: a well-posed skew-normal alternative](https://arxiv.org/abs/2609.15306v1) `options` `methodology`
+- **2026-09-14** · `arXiv q-fin.MF` · [The skew Brownian motion should not be used as a risk-neutral returns process: a well-posed skew-normal alternative](https://arxiv.org/abs/2609.15306v1) `options` `methodology`
   - _Lorenzo Torricelli, Michele Bufalo_
 
 ## 2026-W37 · 1 篇
