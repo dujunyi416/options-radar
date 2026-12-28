@@ -1,7 +1,7 @@
-# Options Radar Archive · 245 篇 (94 已推送)
+# Options Radar Archive · 256 篇 (97 已推送)
 
 > 所有命中关键词的论文 (不论是否最终被推送). 按论文发表周倒序.
-> 最近更新: 2026-12-21 11:15 AEST
+> 最近更新: 2026-12-28 12:10 AEST
 > `✓` = 已推送到飞书 (即出现在某次 brief 里). 按 Ctrl/Cmd + F 搜索.
 > JSON 原始档案: [archive.jsonl](archive.jsonl)
 
@@ -10,6 +10,31 @@
 
 - **2027-02-01** ✓ · `Journal of Banking and Finance` · [Options traders, short-term reversals, and return predictability](https://doi.org/10.1016/j.jbankfin.2026.107870) `options`
   - _Yufeng Han, Dayong Huang, Xiao Xiao_
+
+## 2026-W52 · 11 篇
+
+- **2026-12-24** ✓ · `Journal of Derivatives` · [Pricing GPU-Backed Securities: Contract Options, Technology Jumps, and an ABS Benchmark](https://doi.org/10.3905/jod.2026.022) `options`
+  - _Yu Su, Xuan Feng, Salman Huseynov_
+- **2026-12-23** ✓ · `Journal of Finance` · [0DTE Option Pricing](https://doi.org/10.1111/jofi.70112) `options` `methodology`
+  - _FEDERICO M. BANDI, NICOLA FUSARI, ROBERTO RENÒ_
+- **2026-12-22** ✓ · `arXiv q-fin.CP` · [Additive Mixtures for Fast S&P 500/VIX Joint Calibration](https://arxiv.org/abs/2612.37581v1) `options` `methodology`
+  - _Michele Azzone, Jean-Baptiste Moulierac, Gabriele Sbaiz_
+- **2026-12-22** · `arXiv q-fin.CP` · [Brownian Information and Numerical Complexity of Markovian Approximations of the Volterra Square-Root Process](https://arxiv.org/abs/2612.37253v1) `methodology`
+  - _Akihiro Tanaka_
+- **2026-12-22** ✓ · `arXiv q-fin.CP` · [Taming SANOS: Calibration by Discrete Local Volatility](https://arxiv.org/abs/2612.36993v1) `methodology`
+  - _Fabien Le Floc'h_
+- **2026-12-22** ✓ · `arXiv q-fin.MF` · [What is a robust stochastic volatility model? Measure changes, martingality and a common pricing method](https://arxiv.org/abs/2612.36323v1) `options` `methodology`
+  - _Artur Sepp, Parviz Rakhmonov_
+- **2026-12-22** · `Journal of Derivatives` · [Time-Changed Geometric Brownian Motion Model and Option Pricing under Time-Dependent Volatility](https://doi.org/10.3905/jod.2026.021) `options`
+  - _Xuyang Cheng, Xudong Wang, Jun Zhang_
+- **2026-12-22** ✓ · `Journal of Derivatives` · [Strike Salience and Liquidity Quality in US Equity Options Markets](https://doi.org/10.3905/jod.2026.020) `options`
+  - _Roman Garagulagian_
+- **2026-12-21** ✓ · `arXiv q-fin.CP` · [Arbitrage-free Bachelier SSVI surfaces and their connection to Normal SABR](https://arxiv.org/abs/2612.34912v1) `options` `methodology`
+  - _Fabien Le Floc'h_
+- **2026-12-21** ✓ · `arXiv q-fin.MF` · [Smooth finite-dimensional Gaussian approximations of option prices under no-arbitrage constraints: recovering risk-neutral distributions](https://arxiv.org/abs/2612.34317v1) `options`
+  - _Djibril Gueye_
+- **2026-12-21** ✓ · `arXiv q-fin.PR` · [Optimal Variance Swaps](https://arxiv.org/abs/2612.33918v1) `options`
+  - _Emanuele Luzzi, Paul Schneider, Rohan Sen_
 
 ## 2026-W51 · 10 篇
 
@@ -247,17 +272,17 @@
 
 ## 2026-W39 · 6 篇
 
-- **2026-09-22** ✓ · `arXiv q-fin.MF` · [Surface-Driven Stochastic Volatility for Commodity Options: Identification of Stochastic Vol-of-Vol and Leverage from Smile Dynamics](https://arxiv.org/abs/2609.27138v1) `options` `methodology`
+- **2026-09-22** · `arXiv q-fin.MF` · [Surface-Driven Stochastic Volatility for Commodity Options: Identification of Stochastic Vol-of-Vol and Leverage from Smile Dynamics](https://arxiv.org/abs/2609.27138v1) `options` `methodology`
   - _Arthur Steve Tchoneteck, Tingjia Zhang, Frederi Viens_
-- **2026-09-22** ✓ · `arXiv q-fin.RM` · [Loss Choice or Model Choice? The Role of Forecast Level in Cryptocurrency Volatility Forecasting](https://arxiv.org/abs/2609.27024v1) `methodology`
+- **2026-09-22** · `arXiv q-fin.RM` · [Loss Choice or Model Choice? The Role of Forecast Level in Cryptocurrency Volatility Forecasting](https://arxiv.org/abs/2609.27024v1) `methodology`
   - _Andrzej Tokajuk, Jarosław A. Chudziak_
-- **2026-09-22** ✓ · `arXiv q-fin.MF` · [Liquidity Provision and Rebate Design in Option Markets](https://arxiv.org/abs/2609.26606v1) `options` `methodology`
+- **2026-09-22** · `arXiv q-fin.MF` · [Liquidity Provision and Rebate Design in Option Markets](https://arxiv.org/abs/2609.26606v1) `options` `methodology`
   - _Samuel N. Cohen, Lyndon Drake, Zihan Guo, Christoph Reisinger_
-- **2026-09-22** ✓ · `arXiv q-fin.MF` · [Optimal Investment and Consumption in Financial Markets with Integrated Variance Clocks](https://arxiv.org/abs/2609.26349v1) `methodology`
+- **2026-09-22** · `arXiv q-fin.MF` · [Optimal Investment and Consumption in Financial Markets with Integrated Variance Clocks](https://arxiv.org/abs/2609.26349v1) `methodology`
   - _Eduardo Abi Jaber, Florian Gutekunst, Martin Herdegen, David Hobson_
-- **2026-09-22** ✓ · `arXiv q-fin.MF` · [Modeling interest rate swap volatility with GARCH processes](https://arxiv.org/abs/2609.25965v1) `options` `methodology`
+- **2026-09-22** · `arXiv q-fin.MF` · [Modeling interest rate swap volatility with GARCH processes](https://arxiv.org/abs/2609.25965v1) `options` `methodology`
   - _Michał Balcerek, Michał Wronka_
-- **2026-09-21** ✓ · `arXiv q-fin.RM` · [Risk diversification for infinitely divisible distributions](https://arxiv.org/abs/2609.25452v1) `methodology`
+- **2026-09-21** · `arXiv q-fin.RM` · [Risk diversification for infinitely divisible distributions](https://arxiv.org/abs/2609.25452v1) `methodology`
   - _Peng Liu, Tiantian Mao_
 
 ## 2026-W38 · 5 篇
